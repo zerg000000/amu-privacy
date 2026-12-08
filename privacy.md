@@ -50,4 +50,4 @@ This page changes when amu starts to handle data in a different way. The date at
 
 Developer: Albert Lai (amu on Google Play and the App Store).
 
-Send questions about this policy to [kayulai2+amu@gmail.com](mailto:kayulai2+amu@gmail.com).
+Send questions about this policy to [hdvdrom@gmail.com](mailto:hdvdrom@gmail.com).
