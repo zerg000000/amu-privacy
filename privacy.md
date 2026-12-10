@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # amu privacy policy
 
-Last updated: 8 December 2026
+Last updated: 10 December 2026
 
 amu is a game emulator for Android and iPhone. This page says what data amu handles and where that data goes.
 
@@ -41,6 +41,20 @@ amu can send the add-games address to a nearby computer over Bluetooth LE. The c
 On Android 11 and older, Android requires the location permission for a Bluetooth scan. amu does not read your location.
 
 amu also reads which game controllers are connected, with their names and battery levels, to show them on screen. That information stays on your phone.
+
+## Play together stays on your Wi-Fi network
+
+While a game is open for Play together, amu listens on your phone on port 8724 so another phone on the same Wi-Fi can join as a controller. amu announces your phone's name and the game's title on the local network, so nearby phones can list that game. The announcement does not include the join code. Leaving the game stops the listener and the announcement.
+
+A phone looks for those announcements while its shelf is open, and on iPhone after you open Play together. The list shows the other phone's name and the game title.
+
+A phone that scans the Play together code sends its phone name, a random guest id, and the buttons and stick moves for the seat it takes. A phone that asks to join from the nearby list or from an invite link sends its phone name and waits to be let in. The host shows that name while the game is playing.
+
+The Play together code contains the host's address, port 8724, and a random code that changes each time the game starts. An invite link contains the game title, the host phone's name, and the host's address. It does not contain the join code. If you share that link, the app you choose receives the game title, the host phone's name, and the host's address.
+
+Play together uses plain network connections, which are not encrypted. Use it only on a network that you trust. These details stay between the phones that are playing. amu does not send them to the developer.
+
+amu uses the camera to read a Play together code. It does not keep the camera picture or send it anywhere.
 
 ## Changes to this policy
 
